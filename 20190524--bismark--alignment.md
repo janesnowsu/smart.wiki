@@ -42,7 +42,7 @@ test_data_bismark_bt2.M-bias.txt
 部分文件内容如下
 CpG contextposition        count methylated        count unmethylated      % methylation   coverage1       42      13      76.36   552       31      9       77.50   40
 
-
+2.https://blog.csdn.net/qq_29300341/article/details/53302961
 
 
 
