@@ -1,0 +1,2 @@
+Principle:
+once sequenced ,unmethylated cytosine are represented by thymines and 5mC and 5hmC are represented by cytosines.By  comparing sequences to references sequences(C/T and G/A converted genome),the methylation status can be assessed.
