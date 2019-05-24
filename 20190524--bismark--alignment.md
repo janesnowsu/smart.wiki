@@ -1,4 +1,4 @@
-bismark 识别甲基化位点
+1.bismark 识别甲基化位点
 在bismark中，根据甲基化的C所处的上下文环境，分成以下3类；
 CpG
 CHG
@@ -41,6 +41,7 @@ test_data_bismark_bt2.M-bias.txt
 定义了每一个甲基化位点的详细信息，%methylation就是我们定量常用的beta 值
 部分文件内容如下
 CpG contextposition        count methylated        count unmethylated      % methylation   coverage1       42      13      76.36   552       31      9       77.50   40
+
 
 
 
